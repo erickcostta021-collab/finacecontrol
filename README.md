@@ -569,4 +569,5 @@ copies or substantial portions of the Software.
 *Feito com 💜 pela equipe XPIRIA*
 
 </div>#   f i n a c e  
+ #   f i n a c e  
  
